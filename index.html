@@ -4,9 +4,9 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#fbf7f2">
-  <meta name="description" content="Aveo Beauty Studio в София. Маникюр, педикюр и beauty процедури. Запазете своя час.">
+  <meta name="description" content="Aveo Beauty Studio в София. Фризьорски услуги, маникюр, педикюр и beauty процедури. Запазете своя час.">
   <title>Aveo Beauty Studio — София</title>
-  <link rel="icon" href="assets/aveo-logo.png">
+  <link rel="icon" type="image/png" href="assets/aveo-logo.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
@@ -75,7 +75,6 @@
         <p class="section-intro" data-i18n="services_intro">Разгледай услугите по категории и цени. Избери това, от което имаш нужда, и изпрати заявка за удобен час.</p>
       </div>
 
-      <!-- Контейнеры для подгрузки прайс-листа через script.js -->
       <div class="main-sections" id="mainSections" aria-label="Основни раздели"></div>
       <div class="category-tabs" id="categoryTabs" aria-label="Подкатегории услуги"></div>
       <div class="service-list" id="serviceList" aria-live="polite"></div>
@@ -100,12 +99,12 @@
       <div class="section-heading centered">
         <p class="eyebrow"><span class="gold-line"></span> KIND WORDS</p>
         <h2 data-i18n-html="reviews_title">Думите, които<br><em>ни вдъхновяват.</em></h2>
-        
+
         <a class="review-rating-link" href="https://www.google.com/maps/search/?api=1&query=Aveo+Beauty+Studio+Sofia+Lozenets" target="_blank" rel="noopener noreferrer" title="Виж в Google Карти">
           <div class="review-rating">
             <strong>5.0</strong>
             <span class="stars">★★★★★</span>
-            <small data-i18n="reviews_count">5 Google отзива</small>
+            <small data-i18n="reviews_count">19 Google отзива</small>
           </div>
         </a>
       </div>
@@ -144,7 +143,6 @@
       <form id="bookingForm" class="booking-form" novalidate>
         <div class="form-title"><span>01 / BOOKING REQUEST</span><strong data-i18n="form_heading">Заяви посещение</strong></div>
 
-        <!-- Скрытая ловушка от спам-ботов (Honeypot) -->
         <div style="display:none !important;">
           <label>Website <input type="text" name="website" tabindex="-1" autocomplete="off"></label>
         </div>
@@ -170,7 +168,7 @@
 
             <div class="picker-dropdown" id="pickerDropdown" hidden>
               <div class="picker-search-wrap">
-                <input type="search" id="pickerSearch" data-i18n-placeholder="picker_search_ph" placeholder="Търси процедура (напр. гел лак, вежди, почистване)..." autocomplete="off">
+                <input type="search" id="pickerSearch" data-i18n-placeholder="picker_search_ph" placeholder="Търси процедура (напр. подстригване, гел лак, вежди)..." autocomplete="off">
               </div>
               <div class="picker-filters" id="pickerFilters"></div>
               <div class="picker-options" id="pickerOptions"></div>
@@ -242,7 +240,7 @@
     <span>© <span id="year"></span> AVEO BEAUTY STUDIO · SOFIA</span>
     <a href="#home" data-i18n="footer_top">Нагоре ↑</a>
   </footer>
-  
+
   <script src="script.js"></script>
 </body>
 </html>

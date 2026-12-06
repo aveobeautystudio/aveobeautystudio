@@ -403,12 +403,12 @@ h2 em {
   margin: 22px 0 42px;
 }
 
-/* ВЕРХНЯЯ ПАНЕЛЬ РАЗДЕЛОВ С ИКОНКАМИ */
+/* ВЕРХНЯЯ ПАНЕЛЬ РАЗДЕЛОВ С ИКОНКАМИ (АДАПТИРОВАНО ПОД 6 РАЗДЕЛОВ) */
 .main-sections {
   display: flex;
   justify-content: center;
   align-items: center;
-  gap: clamp(18px, 4.5vw, 56px);
+  gap: clamp(14px, 3.2vw, 44px);
   padding: 26px 20px;
   margin-bottom: 28px;
   background: #f5ebe2;
@@ -419,7 +419,7 @@ h2 em {
 .section-pill {
   background: none;
   border: 0;
-  padding: 6px 10px;
+  padding: 6px 8px;
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -432,8 +432,8 @@ h2 em {
 }
 
 .section-icon {
-  width: 74px;
-  height: 74px;
+  width: 72px;
+  height: 72px;
   border-radius: 50%;
   display: grid;
   place-items: center;
@@ -445,8 +445,8 @@ h2 em {
 }
 
 .section-icon svg {
-  width: 38px;
-  height: 38px;
+  width: 36px;
+  height: 36px;
 }
 
 .section-pill:hover {
@@ -1127,23 +1127,24 @@ h2 em {
   }
 
   .main-sections {
-    gap: 12px;
+    gap: 10px 6px;
     padding: 18px 10px;
   }
 
   .section-icon {
-    width: 58px;
-    height: 58px;
+    width: 52px;
+    height: 52px;
   }
 
   .section-icon svg {
-    width: 30px;
-    height: 30px;
+    width: 26px;
+    height: 26px;
   }
 
   .section-pill {
     font-size: 11px;
-    gap: 7px;
+    gap: 6px;
+    padding: 4px 6px;
   }
 
   .category-tabs {
@@ -1257,6 +1258,7 @@ h2 em {
     animation: none !important;
   }
 }
+
 /* КАСТОМНЫЙ ВИДЖЕТ ВЫБОРА УСЛУГ И ВРЕМЕНИ В ФОРМЕ */
 .field-group {
   display: grid;
@@ -1566,6 +1568,7 @@ h2 em {
     grid-template-columns: repeat(3, 1fr);
   }
 }
+
 /* КАСТОМНЫЙ КАЛЕНДАРЬ В ЕДИНОМ СТИЛЕ СО ВРЕМЕНЕМ */
 .date-picker {
   position: relative;
@@ -1681,6 +1684,7 @@ h2 em {
   background: transparent;
   border-color: transparent;
 }
+
 /* ПЕРЕКЛЮЧАТЕЛЬ ЯЗЫКОВ В ШАПКЕ */
 .header-controls {
   display: flex;
@@ -1733,6 +1737,7 @@ h2 em {
     font-size: 9px;
   }
 }
+
 /* СТИЛИ ДЛЯ КЛИКАБЕЛЬНОГО РЕЙТИНГА И КНОПКИ ОТЗЫВОВ */
 .review-rating-link {
   display: inline-block;
